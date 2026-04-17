@@ -1,0 +1,235 @@
+{
+  "status": "success",
+  "metadata": {
+    "filename": "8c9a88f3-532e-4f76-aa77-c9ac7ee24c5a_22DCE040_Week2.pdf",
+    "file_path": "D:\\ADAI Agent\\data\\uploads\\8c9a88f3-532e-4f76-aa77-c9ac7ee24c5a_22DCE040_Week2.pdf",
+    "file_size_bytes": 231208,
+    "file_type": "pdf",
+    "processed_at": "2026-04-17 14:12:15",
+    "processing_time_seconds": 8.79,
+    "extractor_used": "PDFExtractor",
+    "quality_assessment": {
+      "file_type": "pdf",
+      "file_size": 231208,
+      "readable": true,
+      "quality_score": 1.0,
+      "issues": [],
+      "num_pages": 2,
+      "is_scanned": false
+    },
+    "detected_language": "English",
+    "detected_language_code": "eng",
+    "num_pages": 2,
+    "pdf_metadata": {
+      "Title": "22DCE040_Week2",
+      "Producer": "Skia/PDF m148 Google Docs Renderer"
+    },
+    "table_backends": {
+      "pdfplumber": true,
+      "camelot": true,
+      "tabula": false
+    },
+    "page_width": 612,
+    "page_height": 792
+  },
+  "text": {
+    "raw": "\n--- Page 1 ---\n\nReporting No: Week No: 2 From : 06/01/26 To : 12/01/26\nProject ID:\nProject Title: Autonomous Document Intelligence & Extraction Agent\nWEEKLY REPORT\nWork done in last week (Attach supporting Documents):\n1.Narrowed the scope to concentrate on document-based data extraction\nand validation (in PDF, DOCX, and plain text formats).\n2.Assessed document intelligence technologies such as text-based,\nlayout-aware, and OCR document extraction techniques.\n3.Evaluated standard data validation techniques, including schema\nverification, consistency, completeness, and rule-based validation.\n4.Try Different models for OCR/Extraction\nQwen2.5-VL-32B-Instruct/Qwen3-235B-A22B-Thinking-2507\nPlans for next week:\n1.Prepare a detailed workflow and data flow diagram for the system.\n2.Set up the development environment and project repository.\n3.Begin initial experimentation with document input handling and parsing\nReferences:\nhttps://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct\nhttps://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507\nStudent Id:22DCE040\nStudent Name:Japan Kachhiya\n\n--- Page 2 ---\n\nReporting No: Week No: 2 From : 06/01/26 To : 12/01/26\nProject ID:\nProject Title: Autonomous Document Intelligence & Extraction Agent\nSignature of External Guide Signature of Internal Guide\nStudent Id:22DCE040\nStudent Name:Japan Kachhiya",
+    "length": 1341,
+    "word_count": 163
+  },
+  "tables": [
+    {
+      "page": 1,
+      "table_num": 1,
+      "headers": [
+        "0",
+        "1",
+        "2"
+      ],
+      "rows": [
+        [
+          "ork done in last week (Attach supporting Documents):",
+          "",
+          ""
+        ],
+        [
+          "1",
+          ".Narrowed  the  scope  to  concentrate  on  document-based  data  extraction",
+          ""
+        ],
+        [
+          "",
+          "and validation (in PDF, DOCX, and plain text formats).",
+          ""
+        ],
+        [
+          "2.Assessed",
+          "document",
+          "intelligence \ntechnologies \nsuch \nas \ntext-based,"
+        ],
+        [
+          "",
+          "layout-aware, and OCR document extraction techniques.",
+          ""
+        ],
+        [
+          "3.Evaluated",
+          "standard",
+          "data \nvalidation \ntechniques, \nincluding \nschema"
+        ],
+        [
+          "",
+          "verification, consistency, completeness, and rule-based validation.",
+          ""
+        ],
+        [
+          "",
+          "4.Try Different models for OCR/Extraction",
+          ""
+        ],
+        [
+          "",
+          "Qwen2.5-VL-32B-Instruct/Qwen3-235B-A22B-Thinking-2507",
+          ""
+        ]
+      ],
+      "data": [
+        {
+          "0": "ork done in last week (Attach supporting Documents):",
+          "1": "",
+          "2": ""
+        },
+        {
+          "0": "1",
+          "1": ".Narrowed  the  scope  to  concentrate  on  document-based  data  extraction",
+          "2": ""
+        },
+        {
+          "0": "",
+          "1": "and validation (in PDF, DOCX, and plain text formats).",
+          "2": ""
+        },
+        {
+          "0": "2.Assessed",
+          "1": "document",
+          "2": "intelligence \ntechnologies \nsuch \nas \ntext-based,"
+        },
+        {
+          "0": "",
+          "1": "layout-aware, and OCR document extraction techniques.",
+          "2": ""
+        },
+        {
+          "0": "3.Evaluated",
+          "1": "standard",
+          "2": "data \nvalidation \ntechniques, \nincluding \nschema"
+        },
+        {
+          "0": "",
+          "1": "verification, consistency, completeness, and rule-based validation.",
+          "2": ""
+        },
+        {
+          "0": "",
+          "1": "4.Try Different models for OCR/Extraction",
+          "2": ""
+        },
+        {
+          "0": "",
+          "1": "Qwen2.5-VL-32B-Instruct/Qwen3-235B-A22B-Thinking-2507",
+          "2": ""
+        }
+      ],
+      "source": "camelot_stream",
+      "row_count": 9,
+      "col_count": 3
+    },
+    {
+      "page": 2,
+      "table_num": 2,
+      "headers": [
+        "0",
+        "1"
+      ],
+      "rows": [
+        [
+          "Reporting No:                  Week No:  2              From : 06/01/26   To :  12/01/26",
+          ""
+        ],
+        [
+          "Project ID:",
+          ""
+        ],
+        [
+          "Project Title: Autonomous Document Intelligence & Extraction Agent",
+          ""
+        ],
+        [
+          "Signature of External Guide",
+          "Signature of Internal Guide"
+        ],
+        [
+          "Student Id:22DCE040",
+          ""
+        ],
+        [
+          "Student Name:Japan Kachhiya",
+          ""
+        ]
+      ],
+      "data": [
+        {
+          "0": "Reporting No:                  Week No:  2              From : 06/01/26   To :  12/01/26",
+          "1": ""
+        },
+        {
+          "0": "Project ID:",
+          "1": ""
+        },
+        {
+          "0": "Project Title: Autonomous Document Intelligence & Extraction Agent",
+          "1": ""
+        },
+        {
+          "0": "Signature of External Guide",
+          "1": "Signature of Internal Guide"
+        },
+        {
+          "0": "Student Id:22DCE040",
+          "1": ""
+        },
+        {
+          "0": "Student Name:Japan Kachhiya",
+          "1": ""
+        }
+      ],
+      "source": "camelot_stream",
+      "row_count": 6,
+      "col_count": 2
+    }
+  ],
+  "extraction_log": [
+    "Step 1: Preprocessing and quality assessment",
+    "File type detected: pdf",
+    "Quality score: 1.0",
+    "Step 2: Selecting extractor",
+    "Using PDF extractor (digital PDF)",
+    "Step 3: Extracting text content",
+    "Extracted 1341 characters, 163 words",
+    "Detected language: English",
+    "Step 4: Extracting metadata",
+    "Step 5: Extracting tables",
+    "Found 2 tables",
+    "Step 6: AI document classification",
+    "Classified as: form (confidence: 0.95)",
+    "Step 7: Structured extraction skipped (type 'form' has no schema)",
+    "Step 8: Extraction complete in 8.79 seconds",
+    "Step 8: Saving results to: 20260417_141215_8c9a88f3-532e-4f76-aa77-c9ac7ee24c5a_22DCE040_Week2"
+  ],
+  "classification": {
+    "document_type": "form",
+    "confidence": 0.95,
+    "reasoning": "The document is a structured weekly report template used for academic or project progress tracking. It includes fields like work done, plans for the next week, and signatures, which are typical of generic application forms or progress reports rather than any specific predefined document type.",
+    "alternative_type": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": "success",
+  "timestamp": "2026-04-17 14:13:53",
+  "schema_validation": {
+    "valid": true,
+    "errors": [
+      "Empty or null value at certificate_number",
+      "Empty or null value at issue_date",
+      "Empty or null value at primary_person.age",
+      "Empty or null value at primary_person.address",
+      "Empty or null value at primary_person.father_name",
+      "Empty or null value at primary_person.religion",
+      "Empty or null value at secondary_person",
+      "Empty or null value at event_date",
+      "Empty or null value at event_place",
+      "Empty or null value at registrar_name"
+    ]
+  },
+  "business_rules": {
+    "valid": true,
+    "warnings": []
+  },
+  "quality": {
+    "score": 0.5,
+    "issues": []
+  },
+  "overall_assessment": "needs_review",
+  "validated_data": {
+    "certificate_type": "Educational Certificate",
+    "certificate_number": null,
+    "issuing_authority": "Devang Patel Institute of Advanced Technology and Research (DEPSTAR), Changa",
+    "issuing_authority_address": "Department of Computer Engineering, DEPSTAR-FTE, CHARUSAT, Changa",
+    "issue_date": null,
+    "primary_person": {
+      "name": "Japan Kachhiya",
+      "age": null,
+      "address": null,
+      "father_name": null,
+      "religion": null
+    },
+    "secondary_person": null,
+    "event_date": null,
+    "event_place": null,
+    "witnesses": [],
+    "registrar_name": null,
+    "additional_details": {
+      "degree": "Bachelor of Technology (B.Tech) in Computer Engineering",
+      "project_title": "ADAI Agent",
+      "project_code": "CE451.01",
+      "guide_name": "Ms. Urvashi Chaudhary",
+      "enrollment_number": "22DCE040",
+      "declaration_text": "I hereby declare that the project report entitled “ADAI Agent”, submitted to Devang Patel Institute of Advanced Technology and Research (DEPSTAR), Changa, in partial fulfillment of the requirements for the award of the degree of Bachelor of Technology (B.Tech) in Computer Engineering, from the Department of Computer Engineering, DEPSTAR-FTE, CHARUSAT, is a record of the bonafide Major Project (CE451.01) work carried out by me under the guidance of Ms. Urvashi Chaudhary. I further declare that the work presented in this project report is original and has been carried out by me, and that this work has not been submitted previously, either in part or in full, for the award of any degree in this institute or in any other institute or university."
+    }
+  }
+}

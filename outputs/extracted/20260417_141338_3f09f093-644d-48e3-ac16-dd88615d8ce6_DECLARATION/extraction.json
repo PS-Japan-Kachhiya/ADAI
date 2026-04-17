@@ -1,0 +1,116 @@
+{
+  "status": "success",
+  "metadata": {
+    "filename": "3f09f093-644d-48e3-ac16-dd88615d8ce6_DECLARATION.pdf",
+    "file_path": "D:\\ADAI Agent\\data\\uploads\\3f09f093-644d-48e3-ac16-dd88615d8ce6_DECLARATION.pdf",
+    "file_size_bytes": 79661,
+    "file_type": "pdf",
+    "processed_at": "2026-04-17 14:13:38",
+    "processing_time_seconds": 10.65,
+    "extractor_used": "PDFExtractor",
+    "quality_assessment": {
+      "file_type": "pdf",
+      "file_size": 79661,
+      "readable": true,
+      "quality_score": 1.0,
+      "issues": [],
+      "num_pages": 1,
+      "is_scanned": false
+    },
+    "detected_language": "English",
+    "detected_language_code": "eng",
+    "num_pages": 1,
+    "pdf_metadata": {
+      "Author": "japan kachhiya",
+      "Creator": "Microsoft® Word 2021",
+      "CreationDate": "D:20260407134040+05'30'",
+      "ModDate": "D:20260407134040+05'30'",
+      "Producer": "Microsoft® Word 2021"
+    },
+    "table_backends": {
+      "pdfplumber": true,
+      "camelot": true,
+      "tabula": false
+    },
+    "page_width": 595.32,
+    "page_height": 841.92
+  },
+  "text": {
+    "raw": "\n--- Page 1 ---\n\nDECLARATION BY THE CANDIDATE\nI hereby declare that the project report entitled “ADAI Agent”, submitted to Devang Patel\nInstitute of Advanced Technology and Research (DEPSTAR), Changa, in partial fulfillment of\nthe requirements for the award of the degree of Bachelor of Technology (B.Tech) in Computer\nEngineering, from the Department of Computer Engineering, DEPSTAR-FTE, CHARUSAT,\nis a record of the bonafide Major Project (CE451.01) work carried out by me under the guidance\nof Ms. Urvashi Chaudhary.\nI further declare that the work presented in this project report is original and has been carried\nout by me, and that this work has not been submitted previously, either in part or in full, for the\naward of any degree in this institute or in any other institute or university.\nJapan Kachhiya(22DCE040)",
+    "length": 822,
+    "word_count": 132
+  },
+  "tables": [],
+  "extraction_log": [
+    "Step 1: Preprocessing and quality assessment",
+    "File type detected: pdf",
+    "Quality score: 1.0",
+    "Step 2: Selecting extractor",
+    "Using PDF extractor (digital PDF)",
+    "Step 3: Extracting text content",
+    "Extracted 822 characters, 132 words",
+    "Detected language: English",
+    "Step 4: Extracting metadata",
+    "Step 5: Extracting tables",
+    "Found 0 tables",
+    "Step 6: AI document classification",
+    "Classified as: certificate (confidence: 0.85)",
+    "Step 7: Extracting structured data for certificate",
+    "Structured extraction complete (confidence: 0.6)",
+    "Step 8: Extraction complete in 10.65 seconds",
+    "Step 8: Saving results to: 20260417_141338_3f09f093-644d-48e3-ac16-dd88615d8ce6_DECLARATION"
+  ],
+  "classification": {
+    "document_type": "certificate",
+    "confidence": 0.85,
+    "reasoning": "The document excerpt is a declaration by a student regarding their project work, which is typically part of a completion certificate or project submission for an academic degree. While it is not a full certificate, it is closely associated with the formal certification process of academic project completion. The context suggests it is part of a larger document that would qualify as a 'certificate' under the given categories.",
+    "alternative_type": "form"
+  },
+  "structured_data": {
+    "certificate_type": "Educational Certificate",
+    "certificate_number": null,
+    "issuing_authority": "Devang Patel Institute of Advanced Technology and Research (DEPSTAR), Changa",
+    "issuing_authority_address": "Department of Computer Engineering, DEPSTAR-FTE, CHARUSAT, Changa",
+    "issue_date": null,
+    "primary_person": {
+      "name": "Japan Kachhiya",
+      "age": null,
+      "address": null,
+      "father_name": null,
+      "religion": null
+    },
+    "secondary_person": null,
+    "event_date": null,
+    "event_place": null,
+    "witnesses": [],
+    "registrar_name": null,
+    "additional_details": {
+      "degree": "Bachelor of Technology (B.Tech) in Computer Engineering",
+      "project_title": "ADAI Agent",
+      "project_code": "CE451.01",
+      "guide_name": "Ms. Urvashi Chaudhary",
+      "enrollment_number": "22DCE040",
+      "declaration_text": "I hereby declare that the project report entitled “ADAI Agent”, submitted to Devang Patel Institute of Advanced Technology and Research (DEPSTAR), Changa, in partial fulfillment of the requirements for the award of the degree of Bachelor of Technology (B.Tech) in Computer Engineering, from the Department of Computer Engineering, DEPSTAR-FTE, CHARUSAT, is a record of the bonafide Major Project (CE451.01) work carried out by me under the guidance of Ms. Urvashi Chaudhary. I further declare that the work presented in this project report is original and has been carried out by me, and that this work has not been submitted previously, either in part or in full, for the award of any degree in this institute or in any other institute or university."
+    }
+  },
+  "extraction_confidence": 0.6,
+  "comprehensive_confidence": {
+    "overall_confidence": 0.709,
+    "metrics": {
+      "schema_completeness": 0.6,
+      "data_quality": 0.476,
+      "field_confidence": 0.9,
+      "consistency": 1.0,
+      "ocr_quality": 1.0
+    },
+    "grade": "C",
+    "explanations": [
+      "⚠️ 40% of required fields are missing",
+      "⚠️ Some fields have missing or invalid data"
+    ],
+    "recommendations": [
+      "Review document to fill in missing required fields",
+      "Manually verify and correct invalid or missing field values"
+    ]
+  }
+}

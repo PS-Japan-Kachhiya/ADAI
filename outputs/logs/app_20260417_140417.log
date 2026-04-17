@@ -1,0 +1,53 @@
+[2026-04-17 14:04:17] [logger] [INFO] Logging system initialized - Log file: D:\ADAI Agent\outputs\logs\app_20260417_140417.log
+[2026-04-17 14:04:17] [logger] [INFO] Log level: INFO
+[2026-04-17 14:04:18] [extractors.pdf_extractor] [INFO] Camelot available for table extraction
+[2026-04-17 14:04:18] [extractors.pdf_extractor] [INFO] Tabula not installed.
+[2026-04-17 14:04:19] [extractors.ocr_extractor] [INFO] EasyOCR not installed. Handwriting fallback disabled.
+[2026-04-17 14:04:19] [extractors.ocr_extractor] [INFO] img2table not installed. Table extraction from images disabled.
+[2026-04-17 14:04:19] [__main__] [INFO] Starting uvicorn server...
+[2026-04-17 14:04:19] [main] [INFO] ============================================================
+[2026-04-17 14:04:19] [main] [INFO] Starting ADAI
+[2026-04-17 14:04:19] [main] [INFO] API Host: 127.0.0.1:8000
+[2026-04-17 14:04:19] [main] [INFO] Debug Mode: False
+[2026-04-17 14:04:19] [main] [INFO] ============================================================
+[2026-04-17 14:04:22] [logger] [INFO] API Call - GET / 
+[2026-04-17 14:04:50] [logger] [INFO] API Call - POST /upload 
+[2026-04-17 14:04:50] [logger] [INFO] File Upload - Name: CoverPage.pdf, Size: D:\ADAI Agent\data\uploads\3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf bytes, Type: 169386
+[2026-04-17 14:04:50] [extractor] [INFO] Initializing DocumentExtractor
+[2026-04-17 14:04:50] [extractors.preprocessor] [INFO] DocumentPreprocessor initialized
+[2026-04-17 14:04:50] [extractors.base_extractor] [INFO] PDFExtractor initialized
+[2026-04-17 14:04:50] [extractors.base_extractor] [INFO] DOCXExtractor initialized
+[2026-04-17 14:04:50] [extractors.base_extractor] [INFO] OCRExtractor initialized
+[2026-04-17 14:04:50] [extractors.ocr_extractor] [INFO] Tesseract ready. Languages: eng, osd
+[2026-04-17 14:04:52] [ai_agent] [INFO] AIAgent initialized with model: mistral-large-latest
+[2026-04-17 14:04:52] [extractor] [INFO] AI Agent initialized for intelligent extraction
+[2026-04-17 14:04:52] [extractor] [INFO] Confidence Scorer initialized
+[2026-04-17 14:04:52] [extractor] [INFO] DocumentExtractor initialized with all extractors
+[2026-04-17 14:04:52] [extractor] [INFO] Starting extraction for: 3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf
+[2026-04-17 14:04:52] [extractors.preprocessor] [INFO] PDF appears to be digital: 3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf
+[2026-04-17 14:04:52] [extractors.preprocessor] [INFO] Quality assessment complete: 3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf - Score: 1.0
+[2026-04-17 14:04:52] [extractors.preprocessor] [INFO] PDF appears to be digital: 3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf
+[2026-04-17 14:04:52] [logger] [INFO] Text Extraction - File: 3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf, Length: 623 chars, Time: 0.17s
+[2026-04-17 14:04:52] [extractor] [INFO] Document language detected: English
+[2026-04-17 14:04:53] [extractors.pdf_extractor] [INFO] No tables found with pdfplumber, trying fallback methods...
+[2026-04-17 14:04:55] [extractors.pdf_extractor] [INFO] Total tables extracted: 0
+[2026-04-17 14:04:55] [ai_agent] [INFO] Calling Mistral AI for document classification
+[2026-04-17 14:04:58] [logger] [INFO] AI Response - Model: mistral-large-latest, Prompt: 3937 chars, Response: 612 chars
+[2026-04-17 14:04:58] [ai_agent] [INFO] Document classified as: certificate (confidence: 0.85)
+[2026-04-17 14:04:58] [ai_agent] [INFO] Calling Mistral AI for certificate data extraction
+[2026-04-17 14:05:03] [logger] [INFO] AI Response - Model: mistral-large-latest, Prompt: 2993 chars, Response: 1060 chars
+[2026-04-17 14:05:03] [ai_agent] [INFO] Successfully extracted 12 top-level fields
+[2026-04-17 14:05:03] [extractor] [INFO] Comprehensive confidence: 0.738 (C)
+[2026-04-17 14:05:03] [extractor] [INFO] Creating extraction output folder
+[2026-04-17 14:05:03] [extractor] [INFO] Extraction results saved to: 20260417_140503_3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage/extraction.json
+[2026-04-17 14:05:03] [extractor] [INFO] Exporting to CSV, Excel, and HTML
+[2026-04-17 14:05:04] [exporters.excel_exporter] [INFO] Exported to Excel: extraction.xlsx
+[2026-04-17 14:05:04] [exporters.html_exporter] [INFO] Exported to HTML: extraction.html
+[2026-04-17 14:05:04] [extractor] [INFO] All exports completed in folder: 20260417_140503_3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage
+[2026-04-17 14:05:05] [database] [INFO] MongoDB connection established successfully
+[2026-04-17 14:05:05] [database] [INFO] Extraction stored in MongoDB: 20260417_140503_3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage
+[2026-04-17 14:05:09] [logger] [INFO] API Call - GET /status/3c024fd9-086e-4e74-bde1-a6a4ba299eb0 
+[2026-04-17 14:06:17] [logger] [INFO] API Call - GET /results/3c024fd9-086e-4e74-bde1-a6a4ba299eb0 
+[2026-04-17 14:11:01] [main] [INFO] ============================================================
+[2026-04-17 14:11:01] [main] [INFO] Shutting down ADAI
+[2026-04-17 14:11:01] [main] [INFO] ============================================================

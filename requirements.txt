@@ -1,0 +1,32 @@
+fastapi
+uvicorn
+python-multipart  # Required for file uploads
+python-docx
+pdfplumber
+pandas
+requests
+python-dotenv # AI & LLM
+mistralai
+loguru
+pymongo        # MongoDB driver
+
+# Export Formats
+openpyxl      # Excel export
+jinja2        # HTML templating
+MarkupSafe     # HTML safety
+
+# OCR Dependencies (optional)
+pytesseract    # OCR engine wrapper
+pdf2image      # PDF to image conversion
+Pillow        # Image processing
+langdetect
+python-magic-bin
+tabulate
+camelot-py[cv]
+pikepdf
+opencv-python
+passlib[bcrypt]
+uvicorn
+fastapi
+# Agents SDK
+openai-agents>=0.1.0

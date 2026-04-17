@@ -1,0 +1,16 @@
+[2026-04-17 11:41:19] [logger] [INFO] Logging system initialized - Log file: D:\ADAI Agent\outputs\logs\app_20260417_114119.log
+[2026-04-17 11:41:19] [logger] [INFO] Log level: INFO
+[2026-04-17 11:41:20] [extractors.pdf_extractor] [INFO] Camelot available for table extraction
+[2026-04-17 11:41:20] [extractors.pdf_extractor] [INFO] Tabula not installed.
+[2026-04-17 11:41:20] [extractors.ocr_extractor] [INFO] EasyOCR not installed. Handwriting fallback disabled.
+[2026-04-17 11:41:20] [extractors.ocr_extractor] [INFO] img2table not installed. Table extraction from images disabled.
+[2026-04-17 11:41:20] [__main__] [INFO] Starting uvicorn server...
+[2026-04-17 11:41:20] [main] [INFO] ============================================================
+[2026-04-17 11:41:20] [main] [INFO] Starting ADAI
+[2026-04-17 11:41:20] [main] [INFO] API Host: 127.0.0.1:8000
+[2026-04-17 11:41:20] [main] [INFO] Debug Mode: False
+[2026-04-17 11:41:20] [main] [INFO] ============================================================
+[2026-04-17 11:41:28] [logger] [INFO] API Call - GET / 
+[2026-04-17 11:46:21] [main] [INFO] ============================================================
+[2026-04-17 11:46:21] [main] [INFO] Shutting down ADAI
+[2026-04-17 11:46:21] [main] [INFO] ============================================================

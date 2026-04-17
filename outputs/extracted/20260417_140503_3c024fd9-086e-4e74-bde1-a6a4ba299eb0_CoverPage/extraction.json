@@ -1,0 +1,117 @@
+{
+  "status": "success",
+  "metadata": {
+    "filename": "3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf",
+    "file_path": "D:\\ADAI Agent\\data\\uploads\\3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf",
+    "file_size_bytes": 169386,
+    "file_type": "pdf",
+    "processed_at": "2026-04-17 14:05:03",
+    "processing_time_seconds": 10.98,
+    "extractor_used": "PDFExtractor",
+    "quality_assessment": {
+      "file_type": "pdf",
+      "file_size": 169386,
+      "readable": true,
+      "quality_score": 1.0,
+      "issues": [],
+      "num_pages": 1,
+      "is_scanned": false
+    },
+    "detected_language": "English",
+    "detected_language_code": "eng",
+    "num_pages": 1,
+    "pdf_metadata": {
+      "Author": "sony",
+      "Creator": "Microsoft® Word 2021",
+      "CreationDate": "D:20260407134005+05'30'",
+      "ModDate": "D:20260407134005+05'30'",
+      "Producer": "Microsoft® Word 2021"
+    },
+    "table_backends": {
+      "pdfplumber": true,
+      "camelot": true,
+      "tabula": false
+    },
+    "page_width": 595.44,
+    "page_height": 841.68
+  },
+  "text": {
+    "raw": "\n--- Page 1 ---\n\nA\nProject Report\nOn\n“ADAI Agent”\n(Major Project- CE451.01)\nPrepared by\nJapan Kachhiya(22DCE040)\nUnder the Supervision of\nMs. Urvashi Chaudhary\nSubmitted to\nCharotar University of Science & Technology (CHARUSAT)\nfor the Partial Fulfillment of the Requirements for the\nDegree of Bachelor of Technology (B.Tech.)\nin Computer Engineering (CE)\nfor 8th semester\nSubmitted at\nAccredited with Grade A+ by NAAC\nDEPARTMENT OF COMPUTER ENGINEERING\nDevang Patel Institute of Advance Technology and Research (DEPSTAR)\nFaculty of Technology & Engineering (FTE), CHARUSAT\nAt: Changa, Dist: Anand, Pin: 388421.\nApril, 2026",
+    "length": 623,
+    "word_count": 91
+  },
+  "tables": [],
+  "extraction_log": [
+    "Step 1: Preprocessing and quality assessment",
+    "File type detected: pdf",
+    "Quality score: 1.0",
+    "Step 2: Selecting extractor",
+    "Using PDF extractor (digital PDF)",
+    "Step 3: Extracting text content",
+    "Extracted 623 characters, 91 words",
+    "Detected language: English",
+    "Step 4: Extracting metadata",
+    "Step 5: Extracting tables",
+    "Found 0 tables",
+    "Step 6: AI document classification",
+    "Classified as: certificate (confidence: 0.85)",
+    "Step 7: Extracting structured data for certificate",
+    "Structured extraction complete (confidence: 0.6)",
+    "Step 8: Extraction complete in 10.98 seconds",
+    "Step 8: Saving results to: 20260417_140503_3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage"
+  ],
+  "classification": {
+    "document_type": "certificate",
+    "confidence": 0.85,
+    "reasoning": "The document excerpt is a project report submitted for partial fulfillment of a Bachelor of Technology degree. While it is not a traditional certificate like a birth or marriage certificate, it serves as an academic completion certificate (project submission) with official institutional details, supervisor name, and university accreditation. It fits best under the 'certificate' category as it is an official document issued by an educational institution for a specific academic achievement.",
+    "alternative_type": "form"
+  },
+  "structured_data": {
+    "certificate_type": "Educational Certificate",
+    "certificate_number": null,
+    "issuing_authority": "Charotar University of Science & Technology (CHARUSAT)",
+    "issuing_authority_address": "At: Changa, Dist: Anand, Pin: 388421",
+    "issue_date": null,
+    "primary_person": {
+      "name": "Japan Kachhiya",
+      "age": null,
+      "address": null,
+      "father_name": null,
+      "religion": null
+    },
+    "secondary_person": null,
+    "event_date": "2026-04-01",
+    "event_place": "Charotar University of Science & Technology (CHARUSAT), Changa, Anand",
+    "witnesses": [],
+    "registrar_name": null,
+    "additional_details": {
+      "project_title": "ADAI Agent",
+      "course": "Bachelor of Technology (B.Tech.) in Computer Engineering (CE)",
+      "semester": "8th semester",
+      "supervisor": "Ms. Urvashi Chaudhary",
+      "institution": "Devang Patel Institute of Advance Technology and Research (DEPSTAR), Faculty of Technology & Engineering (FTE), CHARUSAT",
+      "accreditation": "Grade A+ by NAAC",
+      "department": "Department of Computer Engineering"
+    }
+  },
+  "extraction_confidence": 0.6,
+  "comprehensive_confidence": {
+    "overall_confidence": 0.738,
+    "metrics": {
+      "schema_completeness": 0.6,
+      "data_quality": 0.591,
+      "field_confidence": 0.9,
+      "consistency": 1.0,
+      "ocr_quality": 1.0
+    },
+    "grade": "C",
+    "explanations": [
+      "⚠️ 40% of required fields are missing",
+      "⚠️ Some fields have missing or invalid data"
+    ],
+    "recommendations": [
+      "Review document to fill in missing required fields",
+      "Manually verify and correct invalid or missing field values"
+    ]
+  }
+}

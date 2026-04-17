@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADAI Extraction Report</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px; min-height: 100vh;
+        }
+        .container { max-width: 1200px; margin: 0 auto; background: white; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); overflow: hidden; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px; text-align: center; }
+        .header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .header p { font-size: 1.1em; opacity: 0.9; }
+        .content { padding: 40px; }
+        .section { margin-bottom: 40px; }
+        .section-title { font-size: 1.8em; color: #667eea; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 3px solid #667eea; }
+        .sub-title { font-size: 1.2em; font-weight: bold; color: #374151; margin: 20px 0 10px 0; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .info-card { background: #f9fafb; padding: 16px 20px; border-radius: 8px; border-left: 4px solid #667eea; }
+        .info-label { font-weight: bold; color: #6b7280; margin-bottom: 6px; text-transform: uppercase; font-size: 0.8em; letter-spacing: 0.04em; }
+        .info-value { font-size: 1.05em; color: #1f2937; word-break: break-word; }
+        .info-value.large { font-size: 1.4em; font-weight: bold; color: #4338ca; }
+        .kv-table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+        .kv-table td { padding: 9px 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+        .kv-table td:first-child { font-weight: 600; color: #374151; width: 35%; background: #f9fafb; white-space: nowrap; }
+        .kv-table td:last-child { color: #1f2937; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+        th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+        th { background: #667eea; color: white; font-weight: 600; }
+        tr:nth-child(even) td { background: #f9fafb; }
+        tr:hover td { background: #eef2ff; }
+        .badge { display: inline-block; padding: 5px 14px; border-radius: 20px; font-weight: 600; font-size: 0.9em; }
+        .badge-success { background: #d1fae5; color: #065f46; }
+        .badge-warning { background: #fef3c7; color: #92400e; }
+        .badge-danger  { background: #fee2e2; color: #991b1b; }
+        .badge-info    { background: #dbeafe; color: #1e40af; }
+        .confidence-bar { background: #e5e7eb; height: 26px; border-radius: 13px; overflow: hidden; margin: 8px 0; }
+        .confidence-fill { height: 100%; display: flex; align-items: center; padding: 0 14px; color: white; font-weight: bold; font-size: 0.9em; }
+        .c-high   { background: linear-gradient(90deg, #10b981, #059669); }
+        .c-medium { background: linear-gradient(90deg, #f59e0b, #d97706); }
+        .c-low    { background: linear-gradient(90deg, #ef4444, #dc2626); }
+        .metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 16px 0; }
+        .metric-card { background: #f9fafb; padding: 20px; border-radius: 8px; text-align: center; }
+        .metric-value { font-size: 2em; font-weight: bold; color: #4338ca; }
+        .metric-label { color: #6b7280; margin-top: 6px; text-transform: uppercase; font-size: 0.8em; }
+        .log-entry { padding: 8px 12px; margin: 4px 0; background: #f3f4f6; border-radius: 5px; font-family: 'Courier New', monospace; font-size: 0.88em; color: #374151; }
+        .tag { display: inline-block; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 4px; font-size: 0.9em; margin: 2px; }
+        .highlight { background: #fef9c3; border-left: 4px solid #ca8a04; padding: 12px 18px; border-radius: 6px; margin: 10px 0; }
+        .footer { background: #f3f4f6; padding: 18px; text-align: center; color: #6b7280; font-size: 0.88em; }
+        .doc-icon { font-size: 3em; margin-bottom: 10px; }
+        @media print { body { background: white; padding: 0; } .container { box-shadow: none; } }
+    </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="doc-icon">
+      📋
+      
+    </div>
+    <h1>ADAI Extraction Report</h1>
+    <p>CERTIFICATE &nbsp;·&nbsp; Intelligent Document Analysis</p>
+  </div>
+
+  <div class="content">
+
+    <!-- Classification -->
+    
+    <div class="section">
+      <h2 class="section-title">🤖 AI Classification</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-label">Document Type</div>
+          <div class="info-value large">Certificate</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Confidence</div>
+          <div class="info-value large">85.0%</div>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-label">Alternative Type</div>
+          <div class="info-value">form</div>
+        </div>
+        
+      </div>
+      
+      <div class="highlight">The document excerpt is a project report submitted for partial fulfillment of a Bachelor of Technology degree. While it is not a traditional certificate like a birth or marriage certificate, it serves as an academic completion certificate (project submission) with official institutional details, supervisor name, and university accreditation. It fits best under the 'certificate' category as it is an official document issued by an educational institution for a specific academic achievement.</div>
+      
+    </div>
+    
+
+    <!-- Quality Metrics -->
+    
+    <div class="section">
+      <h2 class="section-title">📊 Quality Metrics</h2>
+      <div class="metric-grid">
+        <div class="metric-card">
+          <div class="metric-value">73.8%</div>
+          <div class="metric-label">Overall Confidence</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">C</div>
+          <div class="metric-label">Quality Grade</div>
+        </div>
+      </div>
+      <div class="sub-title">Detailed Metrics</div>
+      
+      <div style="margin:8px 0">
+        <strong>Schema Completeness</strong>
+        <div class="confidence-bar">
+          <div class="confidence-fill c-low"
+               style="width:60.0%">60.0%</div>
+        </div>
+      </div>
+      
+      <div style="margin:8px 0">
+        <strong>Data Quality</strong>
+        <div class="confidence-bar">
+          <div class="confidence-fill c-low"
+               style="width:59.0%">59.1%</div>
+        </div>
+      </div>
+      
+      <div style="margin:8px 0">
+        <strong>Field Confidence</strong>
+        <div class="confidence-bar">
+          <div class="confidence-fill c-high"
+               style="width:90.0%">90.0%</div>
+        </div>
+      </div>
+      
+      <div style="margin:8px 0">
+        <strong>Consistency</strong>
+        <div class="confidence-bar">
+          <div class="confidence-fill c-high"
+               style="width:100.0%">100.0%</div>
+        </div>
+      </div>
+      
+      <div style="margin:8px 0">
+        <strong>Ocr Quality</strong>
+        <div class="confidence-bar">
+          <div class="confidence-fill c-high"
+               style="width:100.0%">100.0%</div>
+        </div>
+      </div>
+      
+      
+      <div class="sub-title">Analysis</div>
+      <div class="log-entry">⚠️ 40% of required fields are missing</div><div class="log-entry">⚠️ Some fields have missing or invalid data</div>
+      
+      
+      <div class="sub-title">Recommendations</div>
+      <div class="log-entry">💡 Review document to fill in missing required fields</div><div class="log-entry">💡 Manually verify and correct invalid or missing field values</div>
+      
+    </div>
+    
+
+    <!-- Structured Data — type-specific sections -->
+    
+    <div class="section">
+      <h2 class="section-title">📋 Extracted Data</h2>
+
+      
+      
+        <div class="info-grid">
+          <div class="info-card"><div class="info-label">Certificate Type</div><div class="info-value large">Educational Certificate</div></div>
+          <div class="info-card"><div class="info-label">Certificate No.</div><div class="info-value">None</div></div>
+          <div class="info-card"><div class="info-label">Issue Date</div><div class="info-value">None</div></div>
+          <div class="info-card"><div class="info-label">Event Date</div><div class="info-value">2026-04-01</div></div>
+        </div>
+        
+        <div class="sub-title">Primary Person</div>
+        <table class="kv-table"><tbody><tr><td>Name</td><td>Japan Kachhiya</td></tr></tbody></table>
+        
+        
+        <div class="sub-title">Issuing Authority</div>
+        <table class="kv-table"><tbody>
+          <tr><td>Authority</td><td>Charotar University of Science & Technology (CHARUSAT)</td></tr>
+          <tr><td>Registrar</td><td>None</td></tr>
+        </tbody></table>
+
+      
+      
+
+    </div>
+    
+
+    <!-- Metadata -->
+    <div class="section">
+      <h2 class="section-title">ℹ️ Document Metadata</h2>
+      <div class="info-grid">
+        <div class="info-card"><div class="info-label">Filename</div><div class="info-value">3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage.pdf</div></div>
+        <div class="info-card"><div class="info-label">File Type</div><div class="info-value">PDF</div></div>
+        <div class="info-card"><div class="info-label">Processing Time</div><div class="info-value">10.98s</div></div>
+        <div class="info-card"><div class="info-label">Word Count</div><div class="info-value">91</div></div>
+        <div class="info-card"><div class="info-label">Language</div><div class="info-value">English</div></div>
+        <div class="info-card"><div class="info-label">Extractor</div><div class="info-value">PDFExtractor</div></div>
+      </div>
+    </div>
+
+    <!-- Processing Log -->
+    
+    <div class="section">
+      <h2 class="section-title">📝 Processing Log</h2>
+      
+      <div class="log-entry">1. Step 1: Preprocessing and quality assessment</div>
+      
+      <div class="log-entry">2. File type detected: pdf</div>
+      
+      <div class="log-entry">3. Quality score: 1.0</div>
+      
+      <div class="log-entry">4. Step 2: Selecting extractor</div>
+      
+      <div class="log-entry">5. Using PDF extractor (digital PDF)</div>
+      
+      <div class="log-entry">6. Step 3: Extracting text content</div>
+      
+      <div class="log-entry">7. Extracted 623 characters, 91 words</div>
+      
+      <div class="log-entry">8. Detected language: English</div>
+      
+      <div class="log-entry">9. Step 4: Extracting metadata</div>
+      
+      <div class="log-entry">10. Step 5: Extracting tables</div>
+      
+      <div class="log-entry">11. Found 0 tables</div>
+      
+      <div class="log-entry">12. Step 6: AI document classification</div>
+      
+      <div class="log-entry">13. Classified as: certificate (confidence: 0.85)</div>
+      
+      <div class="log-entry">14. Step 7: Extracting structured data for certificate</div>
+      
+      <div class="log-entry">15. Structured extraction complete (confidence: 0.6)</div>
+      
+      <div class="log-entry">16. Step 8: Extraction complete in 10.98 seconds</div>
+      
+      <div class="log-entry">17. Step 8: Saving results to: 20260417_140503_3c024fd9-086e-4e74-bde1-a6a4ba299eb0_CoverPage</div>
+      
+      <div class="log-entry">18. Step 9: Exporting to multiple formats</div>
+      
+      <div class="log-entry">19.   ✓ CSV: extraction.csv</div>
+      
+      <div class="log-entry">20.   ✓ Excel: extraction.xlsx</div>
+      
+    </div>
+    
+
+  </div>
+
+  <div class="footer">
+    Generated by ADAI &nbsp;·&nbsp; 2026-04-17 14:05:04
+  </div>
+</div>
+</body>
+</html>

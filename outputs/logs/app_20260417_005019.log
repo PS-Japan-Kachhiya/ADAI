@@ -1,0 +1,6 @@
+[2026-04-17 00:50:19] [logger] [INFO] Logging system initialized - Log file: D:\ADAI Agent\outputs\logs\app_20260417_005019.log
+[2026-04-17 00:50:19] [logger] [INFO] Log level: INFO
+[2026-04-17 00:50:20] [extractors.pdf_extractor] [INFO] Camelot available for table extraction
+[2026-04-17 00:50:20] [extractors.pdf_extractor] [INFO] Tabula not installed.
+[2026-04-17 00:50:20] [extractors.ocr_extractor] [INFO] EasyOCR not installed. Handwriting fallback disabled.
+[2026-04-17 00:50:20] [extractors.ocr_extractor] [INFO] img2table not installed. Table extraction from images disabled.

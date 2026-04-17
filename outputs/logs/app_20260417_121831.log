@@ -1,0 +1,35 @@
+[2026-04-17 12:18:31] [logger] [INFO] Logging system initialized - Log file: D:\ADAI Agent\outputs\logs\app_20260417_121831.log
+[2026-04-17 12:18:31] [logger] [INFO] Log level: INFO
+[2026-04-17 12:18:32] [extractors.pdf_extractor] [INFO] Camelot available for table extraction
+[2026-04-17 12:18:32] [extractors.pdf_extractor] [INFO] Tabula not installed.
+[2026-04-17 12:18:32] [extractors.ocr_extractor] [INFO] EasyOCR not installed. Handwriting fallback disabled.
+[2026-04-17 12:18:32] [extractors.ocr_extractor] [INFO] img2table not installed. Table extraction from images disabled.
+[2026-04-17 12:18:32] [__main__] [INFO] Starting uvicorn server...
+[2026-04-17 12:18:32] [main] [INFO] ============================================================
+[2026-04-17 12:18:33] [main] [INFO] Starting ADAI
+[2026-04-17 12:18:33] [main] [INFO] API Host: 127.0.0.1:8000
+[2026-04-17 12:18:33] [main] [INFO] Debug Mode: False
+[2026-04-17 12:18:33] [main] [INFO] ============================================================
+[2026-04-17 12:18:55] [logger] [INFO] API Call - POST /upload 
+[2026-04-17 12:18:55] [logger] [INFO] File Upload - Name: Certificate.pdf, Size: D:\ADAI Agent\data\uploads\cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf bytes, Type: 129920
+[2026-04-17 12:18:55] [extractor] [INFO] Initializing DocumentExtractor
+[2026-04-17 12:18:55] [extractors.preprocessor] [INFO] DocumentPreprocessor initialized
+[2026-04-17 12:18:55] [extractors.base_extractor] [INFO] PDFExtractor initialized
+[2026-04-17 12:18:55] [extractors.base_extractor] [INFO] DOCXExtractor initialized
+[2026-04-17 12:18:55] [extractors.base_extractor] [INFO] OCRExtractor initialized
+[2026-04-17 12:18:55] [extractors.ocr_extractor] [WARNING] Tesseract may not be installed correctly.
+[2026-04-17 12:18:56] [ai_agent] [INFO] AIAgent initialized with model: mistral-large-latest
+[2026-04-17 12:18:56] [extractor] [INFO] AI Agent initialized for intelligent extraction
+[2026-04-17 12:18:56] [extractor] [INFO] Confidence Scorer initialized
+[2026-04-17 12:18:56] [extractor] [INFO] DocumentExtractor initialized with all extractors
+[2026-04-17 12:18:56] [extractor] [INFO] Starting extraction for: cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf
+[2026-04-17 12:18:56] [extractors.preprocessor] [INFO] PDF appears to be scanned: cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf
+[2026-04-17 12:18:56] [extractors.preprocessor] [INFO] Quality assessment complete: cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf - Score: 1.0
+[2026-04-17 12:18:56] [extractors.preprocessor] [INFO] PDF appears to be scanned: cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf
+[2026-04-17 12:18:56] [extractors.ocr_extractor] [INFO] Converting scanned PDF to images: cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf
+[2026-04-17 12:18:56] [logger] [ERROR] OCRExtraction: Unable to get page count. Is poppler installed and in PATH? | File: D:\ADAI Agent\data\uploads\cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf
+[2026-04-17 12:18:56] [logger] [ERROR] DocumentExtraction: Unable to get page count. Is poppler installed and in PATH? | File: D:\ADAI Agent\data\uploads\cef5e438-05b0-4734-b249-5984ec6b538a_Certificate.pdf
+[2026-04-17 12:19:21] [logger] [INFO] API Call - GET /status/cef5e438-05b0-4734-b249-5984ec6b538a 
+[2026-04-17 14:01:48] [main] [INFO] ============================================================
+[2026-04-17 14:01:48] [main] [INFO] Shutting down ADAI
+[2026-04-17 14:01:48] [main] [INFO] ============================================================
